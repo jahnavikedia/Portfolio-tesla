@@ -1,0 +1,45 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --bg: #0b1020;
+  --fg: #f5f7ff;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+html, body, #__next { height: 100%; }
+body {
+  background: radial-gradient(1200px 800px at 20% -10%, #151a30, var(--bg));
+  color: var(--fg);
+  font-family: var(--font-comic), cursive;
+}
+
+.bg-grid {
+  background-image: radial-gradient(rgba(255,255,255,0.07) 1px, transparent 1px);
+  background-size: 24px 24px;
+  background-position: -1px -1px;
+}
+
+.card {
+  @apply rounded-2xl border border-white/10 bg-white/5 backdrop-blur p-5 shadow-lg;
+}
+
+.btn {
+  @apply inline-flex items-center gap-2 rounded-full border border-white/15 bg-white/10 px-4 py-2 text-sm font-semibold hover:bg-white/20 transition;
+}
+
+/* Concept Constellation Animation */
+@keyframes pulse-slow {
+  0%, 100% {
+    opacity: 1;
+    transform: translateY(0);
+  }
+  50% {
+    opacity: 0.85;
+    transform: translateY(-2px);
+  }
+}

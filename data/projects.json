@@ -1,0 +1,26 @@
+[
+  {
+    "title": "Bookit — Restaurant Reservation System",
+    "category": "Full Stack",
+    "stack": "TypeScript, Node.js, React, MongoDB, AWS, Docker",
+    "hypothesis": "Cloud-native microservices can handle 1K+ daily reservations seamlessly.",
+    "observation": "Delivered system handling 1K+ daily reservations with React/TypeScript frontend, Node.js backend with JWT auth, MongoDB with optimized indexing, deployed on AWS EC2/ALB with Docker and CI/CD via Jenkins achieving 99.5% uptime.",
+    "github": "https://github.com/gopinathsjsu/team-project-20202-mavericks"
+  },
+  {
+    "title": "Payments Processing Platform",
+    "category": "Full Stack",
+    "stack": "React, TypeScript, Angular, Node.js, GraphQL, PostgreSQL, AWS, Docker",
+    "hypothesis": "RESTful and GraphQL APIs with optimized frontend bundling can handle 500+ transactions/sec.",
+    "observation": "Built full-stack payment application with React and Angular frontends, developed RESTful and GraphQL APIs with Node.js handling 500+ transactions/sec, integrated PostgreSQL with Kafka for real-time streaming, optimized build with Webpack/Babel reducing bundle size by 40%.",
+    "github": "https://github.com/jahnavikedia91/payments-application"
+  },
+  {
+    "title": "Log File Analyzer",
+    "category": "Backend",
+    "stack": "Java, Multithreading, JSON",
+    "hypothesis": "Parallel parsing can cut debug latency by 50%.",
+    "observation": "Achieved 1K+ logs/sec processing rate; reduced latency by 50% using multithreading.",
+    "github": "https://github.com/jahnavikedia/Log-File-Analyzer"
+  }
+]

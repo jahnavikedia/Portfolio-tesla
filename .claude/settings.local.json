@@ -1,0 +1,22 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(npm install:*)",
+      "Bash(npm run build:*)",
+      "Bash(lsof:*)",
+      "Bash(xargs kill:*)",
+      "Bash(npm run dev:*)",
+      "Bash(cat:*)",
+      "Bash(for file in components/Experiments.js components/SkillsCast.js components/Contact.js)",
+      "Bash(do echo \"=== $file ===\")",
+      "Bash(done)",
+      "Bash(npx eslint:*)",
+      "Bash(node:*)",
+      "Bash(for file in components/{Hero,About,Experiments,SkillsCast,Contact}.js)",
+      "Bash(tail:*)",
+      "Bash(npx prettier:*)"
+    ],
+    "deny": [],
+    "ask": []
+  }
+}
